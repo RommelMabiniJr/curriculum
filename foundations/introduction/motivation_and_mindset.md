@@ -166,7 +166,7 @@ Learning any new skill is a journey full of speed bumps and obstacles to overcom
 
 <div class="lesson-content__panel" markdown="1">
 
-1. Have a look at how to [become a TOP Success Story](https://dev.to/theodinproject/becoming-a-top-success-story-mindset-3dp2)!
+1. Have a read about this guide: [Becoming a TOP Success Story](https://dev.to/theodinproject/becoming-a-top-success-story-mindset-3dp2)
 1. Once you join the TOP Discord server, give your motivation a bit of a boost! Read about the success of others in the [TOP Discord server's Success Stories forum](https://discord.com/channels/505093832157691914/1089990025162260570).
 1. To learn more about the growth mindset, go through the following resources:
    - [You can learn anything](https://www.khanacademy.org/college-careers-more/talks-and-interviews/talks-and-interviews-unit/conversations-with-sal/a/the-learning-myth-why-ill-never-tell-my-son-hes-smart)
